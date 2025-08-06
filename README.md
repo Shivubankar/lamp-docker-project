@@ -1,3 +1,8 @@
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
+![Apache](https://img.shields.io/badge/Apache-CA2131?style=for-the-badge&logo=apache&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Made with ❤️ by Shivakumar](https://img.shields.io/badge/Made%20with%20%E2%9D%A4%EF%B8%8F%20by-Shivakumar-blueviolet?style=for-the-badge)
 # 🚀 Dockerized LAMP Stack Project
 
 This project demonstrates the deployment of a full LAMP (Linux, Apache, MariaDB, PHP) stack using Docker and Docker Compose.
